@@ -1,0 +1,5 @@
+Rigas Simos
+rsimos1
+JHU
+
+In this assignment we had to create a Tree structure, which is an ordered structure where you can dynamically save different strings. Hard parts of this assignment included finding out how to perform recursion for the == operator and for the toString function. Also, it was hard to undrestand in what conditions was it allowed to add a sibling and how. Also, I had trouble understanding where a delete statement should go besides the constructor. 

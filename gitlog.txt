@@ -1,0 +1,239 @@
+commit 1cd48c026bb09b7174272a83811b98523dcb9c31
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Sun Nov 10 19:30:33 2019 -0500
+
+    finished with all files and made sure evething works with final edits
+
+commit 2c07c6384954535777aa04d8a47dff505e70e7c4
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Sun Nov 10 18:06:49 2019 -0500
+
+    created tree files and edited CTree to have a working add Sibling file
+
+commit 2e64f611d23399e326d0bace719fd8310d822b3d
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Sat Nov 9 16:44:19 2019 -0500
+
+    added operator functions
+
+commit 05ceeaf95e49e1beed496ef6ed7efe2ebf041959
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Sat Nov 9 15:53:39 2019 -0500
+
+    added the add Child functions
+
+commit bf1dd356f384aad8a44e48e1f849bbecc380189d
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Sat Nov 9 13:57:21 2019 -0500
+
+    finished Makefile
+
+commit 24280582c49743f902c8f34cb3b03b5169020422
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Sat Nov 9 13:48:20 2019 -0500
+
+    created ctree constructor on CTree.cpp
+
+commit f3352b5790196a0c8db7fcc8a7053d5774e20416
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Sat Nov 9 13:45:53 2019 -0500
+
+    created destructor on CTree.cpp
+
+commit a4e84ea4bce2cb3677fe0d59bb6aadea907b065e
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Nov 8 19:26:43 2019 -0500
+
+    Created Makefile, Tree.inc, Tree.h files
+
+commit d383e1bea9da35daa8a1afe725ae462087bfb75e
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Oct 25 22:31:59 2019 -0400
+
+    added Makefile and header file
+
+commit 1ecae985b86fd37d5990a4cdaf2ff948626e49bc
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Oct 25 22:31:14 2019 -0400
+
+    added functiontha tdeal with user input
+
+commit 01d775861d2370e6b4ef9529d5f8009ed0c55b30
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Oct 25 22:30:30 2019 -0400
+
+    made final adjustments to main to call functions after user input
+
+commit e44ca8984b6cb6cb38b0f621f9e6cf243dd0bdd3
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Oct 25 19:33:05 2019 -0400
+
+    created print functions for each of the the three orders (r, a, or c)
+
+commit 39faff521a44bed08ab42e067fb7d23a48a5dc8c
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Oct 25 17:43:17 2019 -0400
+
+    minor editsin main
+
+commit daed6b4c2660660f92e8cc4690f5a4ed9491e373
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Oct 25 17:42:31 2019 -0400
+
+    finished coding the print_digraphs function
+
+commit d8b6c3511c13c79803d7509519f6906c0f6fac7b
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Oct 25 03:26:00 2019 -0400
+
+    renamed functions file to digraph.cpp
+
+commit efef2ba4990eb2e21a52418646347ca8bfca046d
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Oct 25 03:24:48 2019 -0400
+
+    renamed main file
+
+commit e5dc3069dd81bafed52f7429d7e0930aa5b807db
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Oct 25 03:22:28 2019 -0400
+
+    remove main to be renamed
+
+commit cecc0b79596035346c7ee3d5566b999c12514eec
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Oct 25 02:58:54 2019 -0400
+
+    no need for second file
+
+commit 9598500f853bbc57bb229b733d2985d2b5eb8b20
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Thu Oct 24 01:43:59 2019 -0400
+
+    initialized the first function that outputs after execution
+
+commit 49374d92551012cfc58de70b1e2f95e52bbebca6
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Thu Oct 24 01:42:28 2019 -0400
+
+    created main and error-checked for command line arguments
+
+commit b3b07937700844f09cfe6cea31e86cdfc8632fd3
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Sep 27 01:33:17 2019 -0400
+
+    created tests and grids, and Makefile
+
+commit b71e685d0b8a6153e185e8f7934b8e514bbb0866
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Sep 27 01:31:47 2019 -0400
+
+    created search_functions.h
+
+commit 95103fc2cc41b8617bedf29dee92fa8474d3f4e4
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Sep 27 01:31:10 2019 -0400
+
+    created search_functions.c
+
+commit af57afa35dd24e891a7f59e8e2cfede0b80803a7
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Sep 27 01:30:24 2019 -0400
+
+    created test_search_functions.c
+
+commit 885b7c4398f4243fc60d2da9399a8f74014826c4
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Sep 27 01:29:37 2019 -0400
+
+    created word_search.c
+
+commit 2ded71bca61573c83c05b8c26f06325433066b5b
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Thu Sep 12 15:58:00 2019 -0400
+
+    edits after thrid submission
+
+commit 1389660cc665ad2b7ba05db74b6ebc380212ac46
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Thu Sep 12 15:54:21 2019 -0400
+
+    edits after second submission
+
+commit 2065d5cb91bbfb934fc2f0b2ea4e62b308a01d72
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Thu Sep 12 15:47:08 2019 -0400
+
+    edits after first submission
+
+commit 46d4777a7e53bdb4f6e6226f3b760b9667e29673
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Thu Sep 12 12:13:35 2019 -0400
+
+    switch case to create all possible outputs
+
+commit 3017cd08be5d9fa81a27a88acb0b3e4a013550ae
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Thu Sep 12 08:41:51 2019 -0400
+
+    edited switch case inside while loop for divisible by 0 case
+
+commit 33888becaa0e1e5597f46e005d0979ecbaec0ece
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Thu Sep 12 08:34:08 2019 -0400
+
+    created while loop and switch to go through the expression and divide/multiply
+
+commit a2a1b97c39ad87199e4ffe2f7ba24bb5d5984a29
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Thu Sep 12 08:08:48 2019 -0400
+
+    continued declaring variables and created scanner for first float
+
+commit 32aa38dac343afe2b44ff40b9e9c47b0722c393b
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Thu Sep 12 01:20:35 2019 -0400
+
+    declared variables and first output
+
+commit 5cdd3b11faaccfe6339d68993d29ec824974ec2e
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Thu Sep 12 00:48:46 2019 -0400
+
+    created arithmetic.c
+
+commit 5cc57de7e0bcbedf36d295fb70606b64dafc2b18
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Sep 6 15:05:39 2019 -0400
+
+    created first.c
+
+commit 45378a9d5f51a9c49d10b746bf7401b469b37121
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Sep 6 15:04:50 2019 -0400
+
+    created second.c
+
+commit c05a60d7748197812e742af59e6735200058837e
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Sep 6 14:53:32 2019 -0400
+
+    created third.c
+
+commit e7dc7062cd01b914584c5a18a08a8e4fb16be248
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Sep 6 13:41:59 2019 -0400
+
+    updated README.txt
+
+commit 2673f4fc816b1a88a9dd7b66835dae1f702c929c
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Fri Sep 6 13:36:59 2019 -0400
+
+    created README.txt
+
+commit 24261191e30c4922a085bbb6623049ddefbd8702
+Author: Rigas Simos <rigassimos@gmail.com>
+Date:   Wed Sep 4 21:34:52 2019 +0000
+
+    Initial commit
